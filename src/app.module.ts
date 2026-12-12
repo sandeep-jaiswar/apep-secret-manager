@@ -8,7 +8,7 @@ import { PermissionModule } from './permission/permission.module';
 import { AuditModule } from './audit/audit.module';
 import { UserModule } from './user/user.module';
 
-import * as Joi from '@hapi/joi';
+import * as Joi from 'joi';
 
 @Module({
   imports: [
